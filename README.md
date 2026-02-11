@@ -50,6 +50,23 @@
 
 If you want to contribute or modify the extension locally, see the [DEVELOPMENT.md](/DEVELOPMENT.md) file for build and setup instructions.
 
+## Repository Module Overview
+
+This repository is a pnpm monorepo managed with Turbo. The main modules are:
+
+- **`src/`** - Core VS Code extension logic (APIs, tools, services, shared runtime code).
+- **`webview-ui/`** - React/Vite frontend used by extension webviews (chat, settings, and UI panels).
+- **`cli/`** - Standalone CLI package for running Kilo workflows outside VS Code.
+- **`packages/`** - Shared libraries and infrastructure packages used across apps, including:
+  - `agent-runtime`, `core`, `core-schemas`, `types`, `ipc`, `telemetry`, `cloud`, `evals`, `vscode-shim`, `build`, `config-eslint`, and `config-typescript`.
+- **`jetbrains/`** - JetBrains ecosystem support:
+  - `plugin/` (Kotlin IntelliJ plugin)
+  - `host/` (Node/TypeScript host runtime)
+- **`apps/`** - Product-adjacent apps and environments:
+  - docs (`kilocode-docs`), Storybook, web evals, nightly variants, and end-to-end test apps (`vscode-e2e`, `playwright-e2e`).
+- **`scripts/`** - Build/release/maintenance scripts.
+- **`benchmark/`** - Benchmark and performance utilities.
+
 ## Contributing
 
 We welcome contributions from developers, writers, and enthusiasts!
